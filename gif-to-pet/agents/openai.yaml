@@ -1,0 +1,4 @@
+interface:
+  display_name: "GIF to Pet"
+  short_description: "Convert one GIF into a Codex pet package"
+  default_prompt: "Use $gif-to-pet to convert this GIF into a Codex pet without generating new images."
